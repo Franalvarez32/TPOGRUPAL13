@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Locales - Galería Dolce Vita</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+
+  <header>
+    <nav aria-label="Navegación principal">
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="servicios.html">Servicios</a></li>
+        <li><a href="entretenimientos.html">Entretenimientos</a></li>
+        <li><a href="locales.html">Locales</a></li>
+        <li><a href="ofertas.html">Ofertas</a></li>
+        <li><a href="gastronomia.html">Gastronomía</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+        <li><button id="modoOscuro" class="btn">☽</button></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <section class="locales-page">
+      <h2>Locales comerciales</h2>
+      <p>
+        Dolce Vita tiene cuatro locales principales, cada uno con una propuesta distinta.
+        Usá el buscador para encontrarlos rápido por nombre.
+      </p>
+
+      <div class="buscador-locales">
+        <label for="buscador-locales">Buscar local por nombre</label>
+        <input 
+          type="search" 
+          id="buscador-locales" 
+          placeholder="Ejemplo: sliddy, nordica, bikes, magnolia…"
+          aria-describedby="ayuda-buscador">
+        <p id="ayuda-buscador" class="ayuda-buscador">
+          Escribí parte del nombre y se filtran las tarjetas. Borrá el texto para ver todos otra vez.
+        </p>
+      </div>
+
+      <div class="grid-locales lista-locales">
+
+        <article class="card tarjeta-local" data-nombre="sliddy">
+          <img class="card-img" src="img/sliddy.jpg" alt="Local de ropa Sliddy">
+          <h3>Sliddy</h3>
+          <p>Indumentaria sobria y urbana, prendas finas y versátiles.</p>
+          <a class="btn" target="_blank" href="https://franalvarez32.github.io/TPO2-ALVAREZCAVALLO/">Visitar local</a>
+        </article>
+
+        <article class="card tarjeta-local" data-nombre="nordica deco nordica">
+          <img class="card-img" src="img/nordica.jpg" alt="Local Nordica Deco">
+          <h3>Nordica Deco</h3>
+          <p>Texturas naturales, colores neutros y materiales nobles para tu casa.</p>
+          <a class="btn" target="_blank" href="https://milidiomede.github.io/nordeco/productos.html">Visitar local</a>
+        </article>
+
+        <article class="card tarjeta-local" data-nombre="lr bikes bicicletas">
+          <img class="card-img" src="img/lrbikes.jpg" alt="Local LR Bikes">
+          <h3>LR Bikes</h3>
+          <p>Bicicletas urbanas, accesorios y servicio para moverte por la ciudad.</p>
+          <a class="btn" target="_blank" href="https://martinlauria.github.io/Local-comercial-final---Martin-Lauria/">Visitar local</a>
+        </article>
+
+        <article class="card tarjeta-local" data-nombre="casa magnolia magnolia">
+          <img class="card-img" src="img/magnolia.jpg" alt="Local Casa Magnolia">
+          <h3>Casa Magnolia</h3>
+          <p>Flores, aromas y detalles para bajar un cambio en medio del ruido.</p>
+          <a class="btn" target="_blank" href="https://camipedrotta.github.io/casamagno/">Visitar local</a>
+        </article>
+
+      </div>
+    </section>
+
+    <section class="mapa-locales">
+      <h2>Mapa de la galería</h2>
+      <p>
+        Ubicación de los locales dentro de Dolce Vita. El mapa es una referencia 
+        visual para orientarte cuando vengas.
+      </p>
+      <div class="mapa-locales-img">
+        <img src="img/mapa.jpg" alt="Mapa de la Galería Dolce Vita con la ubicación de los cuatro locales">
+      </div>
+    </section>
+    <script src="animaciones.js"></script>
+  </main>
+
+  <footer class="footer">
+    <p>© 2025 Galería Dolce Vita · Todos los derechos reservados</p>
+  </footer>
+
+  <script>
+    const inputBuscador = document.getElementById('buscador-locales');
+    const tarjetasLocales = document.querySelectorAll('.tarjeta-local');
+
+    function filtrarLocales() {
+      const texto = inputBuscador.value.toLowerCase().trim();
+
+      tarjetasLocales.forEach(card => {
+        const nombre = card.dataset.nombre.toLowerCase();
+
+        if (texto === '' || nombre.includes(texto)) {
+          card.style.display = 'block';
+          card.classList.add('resaltado');
+        } else {
+          card.style.display = 'none';
+          card.classList.remove('resaltado');
+        }
+      });
+    }
+
+    inputBuscador.addEventListener('input', filtrarLocales);
+
+    inputBuscador.addEventListener('blur', () => {
+      if (inputBuscador.value.trim() === '') {
+        tarjetasLocales.forEach(card => {
+          card.style.display = 'block';
+          card.classList.remove('resaltado');
+        });
+      }
+    });
+  </script>
+
+</body>
+</html>

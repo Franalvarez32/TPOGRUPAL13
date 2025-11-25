@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>contacto</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+
+  <header>
+    <nav aria-label="Navegación principal">
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="servicios.html">Servicios</a></li>
+        <li><a href="entretenimientos.html">Entretenimientos</a></li>
+        <li><a href="locales.html">Locales</a></li>
+        <li><a href="ofertas.html">Ofertas</a></li>
+        <li><a href="gastronomia.html">Gastronomía</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+        <li><button id="modoOscuro" class="btn">☽</button></li>
+      </ul>
+    </nav>
+  </header>
+
+<main>
+  <section class="contacto">
+    <h2>Contacto</h2>
+    <p class="contacto-sub">
+      Si tenés dudas o querés reservar un espacio, escribinos y te respondemos a la brevedad.
+    </p>
+
+    <div class="contacto-grid">
+
+      <div class="contacto-info">
+        <h3>Galería Dolce Vita</h3>
+        <p><strong>Dirección:</strong> Av. Cabildo 1234, CABA</p>
+        <p><strong>Horarios:</strong> Lun a Sáb 10 a 20 h · Dom 12 a 18 h</p>
+        <p><strong>Teléfono:</strong> +54 11 4567-8900</p>
+        <p><strong>Email:</strong> contacto@dolcevita.com</p>
+      <div class="contacto-mapa">
+      <img src="img/mapa.jpg" alt="Mapa ubicación Galería Dolce Vita">
+    </div>
+
+      </div>
+
+      <form class="contacto-form" action="#" method="post">
+        
+        <label for="nombre">Nombre</label>
+        <input type="text" id="nombre" name="nombre" required>
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="tema">Tema</label>
+        <select id="tema" name="tema">
+          <option value="consulta">Consulta general</option>
+          <option value="locales">Locales</option>
+          <option value="eventos">Eventos</option>
+          <option value="ofertas">Ofertas</option>
+        </select>
+
+        <label for="mensaje">Mensaje</label>
+        <textarea id="mensaje" name="mensaje" rows="5" required></textarea>
+
+        <button type="submit" class="btn">Enviar</button>
+        <p id="confirmacion" style="display:none; text-align: center; color: green;" class="tipografiatexto"> ¡Formulario enviado correctamente!</p>
+      </form>
+
+    </div>
+  
+    <div class="chatbot">
+      <h3>Asistente Dolce Vita</h3>
+
+      <div class="chatbox">
+        <div class="msg bot">
+          👋 Hola! Soy el asistente de la galería.  
+          ¿Querés info de locales, horarios u ofertas?
+        </div>
+
+        <div class="msg user">
+          Quiero saber qué locales hay.
+        </div>
+
+        <div class="msg bot">
+          Tenemos 4 locales: Sliddy (ropa), Nordica Deco (hogar),
+          LR Bikes (bicis) y Casa Magnolia (flores). 🌿
+        </div>
+      </div>
+
+      <p class="chatbot-note">
+        *Chat de ejemplo (simulado). Para consultas reales usá el formulario.*
+      </p>
+    </div>
+  </section>
+  <script src="animaciones.js"></script>
+</main>
+
+<footer class="footer">
+    <p>© 2025 Galería Dolce Vita · Todos los derechos reservados</p>
+  </footer>

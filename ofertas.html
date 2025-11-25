@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ofertas - Galería Dolce Vita</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+
+  <header>
+    <nav aria-label="Navegación principal">
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="servicios.html">Servicios</a></li>
+        <li><a href="entretenimientos.html">Entretenimientos</a></li>
+        <li><a href="locales.html">Locales</a></li>
+        <li><a href="ofertas.html">Ofertas</a></li>
+        <li><a href="gastronomia.html">Gastronomía</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+        <li><button id="modoOscuro" class="btn">☽</button></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="ofertas">
+      <h2>Ofertas & beneficios</h2>
+      <p>
+        Seleccioná las cantidades y descubrí cuánto podés ahorrar con las promos de cada local.
+      </p>
+
+      <div class="ofertas-grid">
+
+      
+        <article class="card">
+          <h3>Sliddy · 2x1 en todas las prendas</h3>
+          <p class="oferta-detalle">
+            Llevás dos productos iguales y pagás solo uno. El descuento se aplica automáticamente al total.
+          </p>
+
+          <div class="promo-calculadora">
+            <h4>Calculá tu compra</h4>
+
+            <p>Remera Cinque Terre ($28.000)
+              <input type="number" id="sliddy-cinque" min="0" value="0">
+            </p>
+            <p>Remera Monaco ($28.000)
+              <input type="number" id="sliddy-monaco" min="0" value="0">
+            </p>
+            <p>Remera Western Oversize ($25.000)
+              <input type="number" id="sliddy-western" min="0" value="0">
+            </p>
+            <p>Hoodie "Club" Marrón ($45.000)
+              <input type="number" id="sliddy-hoodie-marron" min="0" value="0">
+            </p>
+            <p>Hoodie "Club" Negro ($45.000)
+              <input type="number" id="sliddy-hoodie-negro" min="0" value="0">
+            </p>
+
+            <button type="button" class="btn" id="btn-sliddy">Calcular total</button>
+            <p class="resultado-promo" id="resultado-sliddy"></p>
+          </div>
+
+          <a class="btn btn-secundario" href="https://franalvarez32.github.io/TPO2-ALVAREZCAVALLO/promociones.html" target="_blank" rel="noopener noreferrer">
+            Ver más
+          </a>
+        </article>
+
+        
+        <article class="card">
+          <h3>Nórdica Deco · 25% off &gt; $75.000</h3>
+          <p class="oferta-detalle">
+            25% de descuento en compras mayores a $75.000 en productos seleccionados.
+          </p>
+
+          <div class="promo-calculadora">
+            <h4>Calculá tu compra</h4>
+
+            <p>Manta de algodón ($32.000)
+              <input type="number" id="nordica-manta" min="0" value="0">
+            </p>
+            <p>Almohadón lino ($18.000)
+              <input type="number" id="nordica-almohadon" min="0" value="0">
+            </p>
+            <p>Toalla waffle ($12.000)
+              <input type="number" id="nordica-toalla" min="0" value="0">
+            </p>
+
+            <button type="button" class="btn" id="btn-nordica">Calcular total</button>
+            <p class="resultado-promo" id="resultado-nordica"></p>
+          </div>
+
+          <a class="btn btn-secundario" href="https://milidiomede.github.io/nordeco/promociones.html" target="_blank" rel="noopener noreferrer">
+            Ver más
+          </a>
+        </article>
+
+        
+        <article class="card">
+          <h3>LR Bikes · Guantes de regalo</h3>
+          <p class="oferta-detalle">
+            Con la compra de tu bici, te llevás unos guantes de regalo. Promo válida para los modelos urbanos y MTB.
+          </p>
+
+          <div class="promo-calculadora">
+            <h4>Calculá tu compra</h4>
+
+            <p>Bici urbana ($430.000)
+              <input type="number" id="bikes-urbana" min="0" value="0">
+            </p>
+            <p>Bici MTB ($520.000)
+              <input type="number" id="bikes-mtb" min="0" value="0">
+            </p>
+
+            <button type="button" class="btn" id="btn-bikes">Calcular total</button>
+            <p class="resultado-promo" id="resultado-bikes"></p>
+          </div>
+
+          <a class="btn btn-secundario" href="https://martinlauria.github.io/TPO---Segunda-entrega---Martin-Lauria/promos.html" target="_blank" rel="noopener noreferrer">
+            Ver más
+          </a>
+        </article>
+
+      
+        <article class="card">
+          <h3>Casa Magnolia · 2x1 en ramos de flores</h3>
+          <p class="oferta-detalle">
+            Especial Día de la Madre. El precio del ramo es $30.000. Llevás dos, pagás uno.
+          </p>
+
+          <div class="promo-calculadora">
+            <h4>Calculá tu compra</h4>
+
+            <p>Cantidad de ramos (precio unitario $30.000)
+              <input type="number" id="magnolia-ramos" min="0" value="0">
+            </p>
+
+            <button type="button" class="btn" id="btn-magnolia">Calcular total</button>
+            <p class="resultado-promo" id="resultado-magnolia"></p>
+          </div>
+
+          <a class="btn btn-secundario" href="https://camipedrotta.github.io/casamagno/promociones.html" target="_blank" rel="noopener noreferrer">
+            Ver más
+          </a>
+        </article>
+
+      </div>
+    </section>
+
+    <script src="animaciones.js"></script>
+  </main>
+
+  <footer class="footer">
+    <p>© 2025 Galería Dolce Vita · Todos los derechos reservados</p>
+  </footer>
+
+</body>
+</html>
